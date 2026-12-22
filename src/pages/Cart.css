@@ -1,0 +1,7 @@
+.cart-img{
+    height: 80px;
+}
+.cart-item-quantity .input-group>.form-control{
+        flex: none;
+        width: 50px;
+}
